@@ -4,7 +4,7 @@ This directory contains the main Lettuce program, an AI assistant for making OMO
 For detailed instructions follow the [Lettuce docs](https://health-informatics-uon/github.io/lettuce).
 
 ## Dependencies
-Lettuce now uses `uv` for dependency management. To install `uv` (MacOS / Linux) run: 
+Lettuce uses `uv` for dependency management. To install `uv` (MacOS / Linux) run: 
 ```bash 
 curl -LsSf https://astral.sh/uv/install.sh | sh
 ```
