@@ -2,10 +2,14 @@ import { Callout } from 'nextra/components';
 
 # Graph routes
 
-Each of the search routes is a `GET` request to a `lettuce/graph/<ancestors/descendants>/<concept_id>` URL, and returns a [`ConceptSuggestionResponse`](/api_reference/api_models/responses).
+Each of the search routes is a `GET` request to a `lettuce/graph/<ancestors | descendants>/<concept_id>` URL, and returns a [`ConceptSuggestionResponse`](/api_reference/api_models/responses).
 
 ## Endpoints
 
 ### `ancestors`
 
+Takes a concept_id and builds a graph of ancestors as a [HierarchyGraph](../omop/ancestor_queries#hierarchygraph).
+This graph is a list describing each concept, and a list of connections between concepts and their direct ancestors.
+
 ### `descendants`
+As `ancestors`, but for descendants instead
