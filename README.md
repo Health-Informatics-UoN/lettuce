@@ -15,6 +15,11 @@ Lettuce is an application for medical researchers that matches the source terms 
 
 The application can be used as an [HTTP API](https://health-informatics-uon.github.io/lettuce/deployment), a [CLI](https://health-informatics-uon.github.io/lettuce/api_reference/cli), or run with a [graphical user interface (GUI)](https://health-informatics-uon.github.io/lettuce/api_reference/ui).
 
+The Lettuce paper is available in [JMIR Medical Informatics](https://medinform.jmir.org/2026/1/e94801).
+
+> [!NOTE]
+> Going into 2027, Lettuce is no longer in active development.
+
 ## Overview
 
 Lettuce uses vector search, a large language model, and text search features to help find the matching concept for a source term.
