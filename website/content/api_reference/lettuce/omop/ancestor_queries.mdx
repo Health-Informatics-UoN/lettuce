@@ -1,0 +1,92 @@
+# `ancestor_queries`
+
+[source](https://github.com/health-informatics-uon/lettuce/blob/main/lettuce/omop/ancestor_queries.py)
+
+## Classes
+### `HierarchyEdge`
+Describes an edge in a graph of concept hierarchy.
+
+```python
+class HierarchyEdge(BaseModel):
+    descendant_concept_id: int
+    ancestor_concept_id: int
+```
+
+### `HierarchyGraph`
+Describes a graph of concept hierarchy
+
+```python
+class HierarchyGraph(BaseModel):
+    concepts: list[ConceptDescription]
+    adjacency_list: list[HierarchyEdge]
+```
+
+## Functions
+
+### `hierarchy_adjacency_query`
+Build a query to assemble an adjacency list for the hierarchy for a query returning concept_ids
+
+```python
+hierarchy_adjacency_query(concept_set_query: Select) -> Select:
+```
+
+#### Parameters
+`concept_set_query: Select`
+
+A SQLalchemy select for a query defining a set of concepts
+
+#### Returns
+`Select`
+
+SQLalchemy Select object for ancestor and descendant concepts
+
+### `ancestor_adjacency_query`
+
+Build a query to assemble an adjacency list for the hierarchy of ancestors to a given concept_id
+
+```python
+ancestor_adjacency_query(concept_id: int) -> Select:
+```
+
+#### Parameters
+`concept_id: int`
+
+The concept_id for a concept for which you want the ancestors
+
+#### Returns
+`Select`
+
+SQLalchemy Select object for ancestor and descendant concepts
+### `descendant_adjacency_query`
+Build a query to assemble an adjacency list for the hierarchy of descendants of a given concept_id
+
+```python
+descendant_adjacency_query(concept_id: int) -> Select:
+```
+
+#### Parameters
+`concept_id: int`
+
+The concept_id for a concept for which you want the ancestors
+
+#### Returns
+`Select`
+
+SQLalchemy Select object for ancestor and descendant concepts
+
+### `bulk_concept_by_id_query`
+Build a query to fetch lots of concepts by ID.
+
+```python
+bulk_concept_by_id_query(concept_ids: list[int]) -> Select:
+```
+
+#### Parameters
+`concept_ids: list[int]`
+
+A list of concept_ids to fetch
+
+#### Returns
+`Select`
+
+A query for retrieving the concept_ids

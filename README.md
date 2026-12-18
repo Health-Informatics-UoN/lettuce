@@ -13,7 +13,12 @@
 
 Lettuce is an application for medical researchers that matches the source terms supplied by the user to concepts in the [Observational Health Data Sciences and Informatics](https://www.ohdsi.org) (OMOP) [standardised vocabularies](https://github.com/OHDSI/Vocabulary-v5.0/wiki)
 
-The application can be used as an [HTTP API](https://health-informatics-uon.github.io/lettuce/deployment), a [CLI](https://health-informatics-uon.github.io/lettuce/api_reference/cli), or run with a [graphical user interface (GUI)](https://health-informatics-uon.github.io/lettuce/api_reference/ui).
+The application can be used as an [HTTP API](https://health-informatics-uon.github.io/lettuce/deployment), a [CLI](https://health-informatics-uon.github.io/lettuce/api_reference/lettuce/cli), or run with a [graphical user interface (GUI)](https://health-informatics-uon.github.io/lettuce/api_reference/lettuce-ui).
+
+The Lettuce paper is available in [JMIR Medical Informatics](https://medinform.jmir.org/2026/1/e94801).
+
+> [!NOTE]
+> Going into 2027, Lettuce is no longer in active development.
 
 ## Overview
 

@@ -24,7 +24,7 @@ INFO:     Application startup complete.
 This means that the server is running, and is able to accept HTTP requests.
 
 Lettuce requires authentication, with the API key configured through the environment.
-The easiest way to test the API is through a service like [postman](https://www.postman.com/) or a client like [bruno](https://www.usebruno.com/).
+The easiest way to test the API is to use the OpenAPI docs by opening the `/docs` endpoint in your browser (e.g. http://0.0.0.0:8000/docs), or through a service like [postman](https://www.postman.com/) or a client like [bruno](https://www.usebruno.com/).
 You will need to set up authentication by adding an API key with the key `Authorization`, and the value set in the environment as `AUTH_API_KEY`.
 
 ## Endpoints
@@ -32,10 +32,14 @@ You will need to set up authentication by adding an API key with the key `Author
 The following endpoints will take HTTP `GET` requests:
 
 - `/health`: Reports that Lettuce is healthy and the version number
-- `/search/text-search/<source term>`: Runs full-text search for the source term
-- `/search/vector-search/<source term>`: Runs semantic search for the source term
-- `/search/ai-search/<source term>`: Runs retrieval-augmented generation search for the source term
+- `/search/`: Checks the database is available, and if so, tells you how many concepts it has
+  - `/search/text-search/<source term>`: Runs full-text search for the source term
+  - `/search/vector-search/<source term>`: Runs semantic search for the source term
+  - `/search/ai-search/<source term>`: Runs retrieval-augmented generation search for the source term
+- `/graph`
+  - `/graph/ancestors/<concept_id>`: Builds an adjacency list for the ancestors of a concept
+  - `/graph/descendants/<concept_id>`: Builds an adjacency list for the descendants of a concept
 
 ## Request options
 Pipeline options can be configured by appending them to the URL.
-For more information, consult [the search routes documentation](/api_reference/lettuce/routers/search_routes.mdx)
+For more information, consult [the search routes documentation](/api_reference/lettuce/routers/search_routes)

@@ -65,10 +65,7 @@ CREATE EXTENSION IF NOT EXISTS vector;
 If you have a parquet file containing embeddings, you can copy them to a table in your cdm schema for Lettuce to read from.
 Example code for this can be found in [omop-lite](https://github.com/Health-Informatics-UoN/omop-lite/blob/main/text-search/load_text_search.py)
 
-<Callout>
-  Code for reading the concept table from an existing database, then encoding the concepts is a [work in progress](https://github.com/Health-Informatics-UoN/lettuce/tree/embedding-building-code/build-embeddings).
-  It works, but is highly experimental.
-</Callout>
+You can also use the lettuce facility to [Build Embeddings](./api_reference/build_embeddings)
 </Steps>
 
 ## Option 2: Set Up a Containerized Database with `omop-ts`
