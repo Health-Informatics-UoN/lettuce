@@ -1,6 +1,9 @@
+---
+title: Build Embeddings
+sidebarTitle: Build Embeddings
+asIndexPage: true
+---
 import { Callout } from 'nextra/components'
-
-# Build embeddings
 
 <Callout type="warning" emoji="⚠️">
   If you run the tests with `uv run pytest` for the embeddings building code, there is a test that will overwrite the embeddings table in your attached OMOP-CDM database. Use the environment variable `SKIP_DATABASE_TESTS=true` to skip this test.
