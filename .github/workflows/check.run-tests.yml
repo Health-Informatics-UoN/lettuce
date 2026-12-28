@@ -102,7 +102,7 @@ jobs:
           docker network rm omop-ts_default || true
 
       - name: Pytest coverage comment
-        uses: MishaKav/pytest-coverage-comment@4cfb48edc8f875ac019afdcfd97c48d78ad2b723
+        uses: MishaKav/pytest-coverage-comment@d53394554e0efd725797e51f94621a8fddac72ad
         with:
           pytest-coverage-path: pytest-coverage.txt
           junitxml-path: pytest.xml
